@@ -1,0 +1,41 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: sans-serif; background-color: #f4f4f4; padding: 20px; }
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+.bloco {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.bloco img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    max-width: 100%;
+}
+
+/* Breakpoints */
+@media (min-width: 480px) {
+    .container { grid-template-columns: repeat(2, 1fr); }
+}
+@media (min-width: 768px) {
+    .container { grid-template-columns: repeat(3, 1fr); }
+}
+@media (min-width: 1280px) {
+    .container { grid-template-columns: repeat(6, 1fr); }
+}
+/* 
+    Created on : 22 de fev. de 2026, 14:55:48
+    Author     : silasrx2
+*/
+
